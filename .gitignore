@@ -1,0 +1,15 @@
+# Local runtime data — never commit
+*.log
+*.log.old
+selftest.txt
+
+# Local build outputs (the release exe is attached to GitHub Releases)
+*.exe
+*.dll
+*.pdb
+build.log
+build.err
+obj/
+bin/
+__pycache__/
+*.pyc
